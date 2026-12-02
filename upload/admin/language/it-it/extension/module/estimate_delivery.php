@@ -1,0 +1,26 @@
+<?php
+$_['heading_title'] = 'Spedizione stimata - Festività';
+$_['text_help'] = 'Festività globali condivise tra tutti i prodotti e negozi. Importare anche l’anno successivo se necessario.';
+$_['text_setup'] = 'Inizializzare le nuove tabelle del modulo.';
+$_['text_empty'] = 'Nessuna festività.';
+$_['text_confirm'] = 'Rimuovere questa festività?';
+$_['entry_date'] = 'Data';
+$_['entry_title'] = 'Nome';
+$_['entry_country'] = 'Paese ISO (es. IT, GR)';
+$_['entry_year'] = 'Anno';
+$_['button_add'] = 'Aggiungi';
+$_['button_remove'] = 'Rimuovi';
+$_['button_import'] = 'Importa festività';
+$_['button_setup'] = 'Inizializza';
+$_['button_cancel'] = 'Indietro';
+$_['text_success'] = 'Salvataggio riuscito.';
+$_['error_permission'] = 'Permessi insufficienti.';
+$_['error_input'] = 'Controllare i dati inseriti.';
+$_['error_api'] = 'Importazione non riuscita: controllare paese, anno, cURL e collegamento HTTPS.';
+$_['ed_tab'] = 'Spedizione stimata';
+$_['ed_days'] = 'Giorni lavorativi di preparazione (0–365; vuoto = disattivata)';
+$_['ed_weekdays'] = 'Giorni non lavorativi';
+$_['ed_holidays'] = 'Festività aggiuntive (una data YYYY-MM-DD per riga)';
+$_['ed_message'] = 'Messaggio informativo (testo semplice)';
+$_['ed_color'] = 'Colore del messaggio';
+$_['ed_error'] = 'Controllare i dati della spedizione: giorni 0–365, almeno un giorno lavorativo, date valide e colore esadecimale.';

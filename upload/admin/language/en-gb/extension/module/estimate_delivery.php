@@ -1,0 +1,26 @@
+<?php
+$_['heading_title'] = 'Estimated dispatch - Holidays';
+$_['text_help'] = 'Global holidays shared across all products and stores. Import the following year when needed.';
+$_['text_setup'] = 'Initialize the new module tables.';
+$_['text_empty'] = 'No holidays.';
+$_['text_confirm'] = 'Remove this holiday?';
+$_['entry_date'] = 'Date';
+$_['entry_title'] = 'Name';
+$_['entry_country'] = 'ISO country (e.g. IT, GR)';
+$_['entry_year'] = 'Year';
+$_['button_add'] = 'Add';
+$_['button_remove'] = 'Remove';
+$_['button_import'] = 'Import holidays';
+$_['button_setup'] = 'Initialize';
+$_['button_cancel'] = 'Back';
+$_['text_success'] = 'Saved successfully.';
+$_['error_permission'] = 'Insufficient permissions.';
+$_['error_input'] = 'Check the submitted data.';
+$_['error_api'] = 'Import failed: check country, year, cURL and HTTPS connectivity.';
+$_['ed_tab'] = 'Estimated dispatch';
+$_['ed_days'] = 'Working days to prepare (0–365; blank = disabled)';
+$_['ed_weekdays'] = 'Non-working days';
+$_['ed_holidays'] = 'Additional holidays (one YYYY-MM-DD date per line)';
+$_['ed_message'] = 'Information message (plain text)';
+$_['ed_color'] = 'Message color';
+$_['ed_error'] = 'Check dispatch settings: 0–365 days, at least one working day, valid dates and hex color.';

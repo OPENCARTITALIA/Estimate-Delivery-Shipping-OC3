@@ -1,0 +1,31 @@
+{{ header }}{{ column_left }}
+<div id="content">
+  <div class="page-header"><div class="container-fluid"><div class="pull-right"><a href="{{ cancel }}" class="btn btn-default">{{ button_cancel }}</a></div><h1>{{ heading_title }}</h1></div></div>
+  <div class="container-fluid">
+    {% if error %}<div class="alert alert-danger">{{ error|escape }}</div>{% endif %}
+    {% if success %}<div class="alert alert-success">{{ success|escape }}</div>{% endif %}
+    <div class="panel panel-default"><div class="panel-heading"><h3 class="panel-title">{{ heading_title }}</h3></div><div class="panel-body">
+      {% if not ready %}<p>{{ text_setup }}</p><form action="{{ action }}" method="post"><input type="hidden" name="action" value="setup"><button type="submit" class="btn btn-primary">{{ button_setup }}</button></form>
+      {% else %}
+      <p>{{ text_help }}</p>
+      <form method="post" action="{{ action }}" class="form-inline" style="margin-bottom:15px">
+        <input type="hidden" name="action" value="import">
+        <label>{{ entry_country }} <input name="country" value="IT" maxlength="2" pattern="[A-Za-z]{2}" class="form-control" required></label>
+        <label>{{ entry_year }} <input name="year" type="number" value="{{ year }}" min="2000" max="2100" class="form-control" required></label>
+        <button class="btn btn-primary" type="submit">{{ button_import }}</button>
+      </form>
+      <form method="post" action="{{ action }}" class="form-inline" style="margin-bottom:15px">
+        <input type="hidden" name="action" value="add">
+        <label>{{ entry_date }} <input type="date" name="date" class="form-control" required></label>
+        <label>{{ entry_title }} <input name="title" maxlength="255" class="form-control" required></label>
+        <button class="btn btn-success" type="submit">{{ button_add }}</button>
+      </form>
+      <div class="table-responsive"><table class="table table-bordered table-hover"><thead><tr><th>{{ entry_date }}</th><th>{{ entry_title }}</th><th></th></tr></thead><tbody>
+      {% for holiday in holidays %}<tr><td>{{ holiday.date|escape }}</td><td>{{ holiday.title|escape }}</td><td><form method="post" action="{{ action }}" onsubmit="return confirm('{{ text_confirm|escape('js') }}');"><input type="hidden" name="action" value="remove"><input type="hidden" name="date" value="{{ holiday.date|escape }}"><button class="btn btn-danger btn-sm" type="submit">{{ button_remove }}</button></form></td></tr>
+      {% else %}<tr><td colspan="3">{{ text_empty }}</td></tr>{% endfor %}
+      </tbody></table></div>
+      {% endif %}
+    </div></div>
+  </div>
+</div>
+{{ footer }}
